@@ -10,4 +10,4 @@ if etudiant["note"]>=10:
     print("Admis")
 else:
     print("Non Admis")
-print(etudiant)
+print(etudiant)g
